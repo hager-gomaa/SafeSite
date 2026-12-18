@@ -1,0 +1,13 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+runs/
+outputs/
+dataset/
+test_data/construction_video.mp4
+test_data/test_image.jpg
+*.avi
+*.mov
+
